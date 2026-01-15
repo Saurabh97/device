@@ -1,0 +1,4 @@
+spring:
+  jpa:
+    auditing:
+      enabled: false
